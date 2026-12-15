@@ -10,6 +10,16 @@
 x install unidecode#installation
 ```
 
+## OpenSSF Scorecard
+
+Overall score: **2.9 / 10**
+
+Lowest-scoring checks:
+
+- **Maintained** (0/10) — 0 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 0
+- **Packaging** (-1/10) — packaging workflow not detected
+- **Code-Review** (1/10) — Found 3/30 approved changesets -- score normalized to 1
+
 ## Source
 
 - **Upstream**: <https://github.com/avian2/unidecode#installation>
@@ -27,12 +37,12 @@ x install unidecode#installation
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-15 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-15 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-17 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-19 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-24 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-15 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-16 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-16 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-18 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-20 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-25 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Improve this data
 
@@ -43,4 +53,4 @@ Install metadata for unidecode#installation lives in the [x-cmd/install](https:/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T16:04:50Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T20:01:47Z._
